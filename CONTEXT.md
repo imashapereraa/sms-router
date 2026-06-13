@@ -21,6 +21,7 @@ Accepts outbound SMS requests over HTTP, routes them to the correct carrier base
 | NZ number | A phone number starting with `+64` (New Zealand); routed to Spark |
 | Global | The fallback carrier for any number that is not AU or NZ |
 | E.164 | The international phone number format used throughout: `+` followed by 7–15 digits |
+| Phone normalisation | The automatic prepending of `+` to any inbound phone number that omits it; applied at all API entry points before validation and storage |
 
 ## Boundaries
 

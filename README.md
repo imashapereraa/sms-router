@@ -140,3 +140,4 @@ Full architectural decisions are documented in [`docs/adr/`](docs/adr/).
 | [0006](docs/adr/0006-reopt-in-out-of-scope.md) | Re-opt-in out of scope |
 | [0007](docs/adr/0007-reserved-message-statuses.md) | Reserved message statuses |
 | [0008](docs/adr/0008-simulated-carrier-delivery.md) | Simulated carrier delivery |
+| [0009](docs/adr/0009-phone-number-normalisation.md) | Phone number normalisation at all API entry points |
